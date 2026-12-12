@@ -1,6 +1,0 @@
-{
-  "name": "GUZO (ጉዞ)",
-  "description": "Discover Ethiopia. Experience More. Ethiopian travel discovery, neighborhood explorer, and interactive trip planner.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
